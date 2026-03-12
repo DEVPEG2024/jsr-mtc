@@ -1,0 +1,14 @@
+{
+  "backgroundImage": "https://media.base44.com/images/public/user_69ad9270f13c93807a75f658/99922d06d_IMG_2479.jpg",
+  "sectionLabel": "Intervention rapide",
+  "title": "Une urgence ?",
+  "titleAccent": "Nous intervenons",
+  "titleSuffix": "7j / 7",
+  "description": "Dégâts des eaux, sinistre, panne de serrure... Notre équipe est disponible pour intervenir rapidement partout en Suisse.",
+  "stats": [
+    { "val": "48h", "label": "Délai devis" },
+    { "val": "24/7", "label": "Urgences" },
+    { "val": "100+", "label": "Projets réalisés" },
+    { "val": "CH", "label": "Suisse entière" }
+  ]
+}

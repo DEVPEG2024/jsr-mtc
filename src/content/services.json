@@ -1,0 +1,14 @@
+{
+  "highlightImage": "https://media.base44.com/images/public/user_69ad9270f13c93807a75f658/f24c0cd43_IMG_2476.jpg",
+  "services": [
+    { "icon": "Hammer", "title": "Rénovation du bâtiment", "desc": "Rénovation complète ou partielle avec des matériaux de qualité premium." },
+    { "icon": "Home", "title": "Aménagement intérieur & extérieur", "desc": "Conception et réalisation d'espaces sur mesure." },
+    { "icon": "TreePine", "title": "Espaces verts", "desc": "Aménagement paysager et entretien de jardins toute l'année." },
+    { "icon": "Wrench", "title": "Maçonnerie", "desc": "Maçonnerie traditionnelle et moderne pour tous types de projets." },
+    { "icon": "Siren", "title": "Dépannage d'urgence", "desc": "Intervention rapide 7j/7 pour tous vos problèmes urgents." },
+    { "icon": "Lock", "title": "Serrurerie", "desc": "Installation, remplacement et dépannage de serrures et systèmes de sécurité." },
+    { "icon": "Building2", "title": "Conciergerie", "desc": "Gestion et entretien de copropriétés et d'immeubles." },
+    { "icon": "DoorOpen", "title": "Menuiserie", "desc": "Menuiserie intérieure et extérieure, portes, fenêtres et mobilier." },
+    { "icon": "ShieldAlert", "title": "Réparation sinistres", "desc": "Prise en charge complète des réparations après sinistres." }
+  ]
+}

@@ -1,0 +1,181 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# Dossier où les images uploadées seront stockées dans le repo
+media_folder: "public/images/uploads"
+# Chemin public utilisé dans les src des images
+public_folder: "/images/uploads"
+
+# Langue de l'interface d'administration
+locale: fr
+
+# Désactiver la publication (tout est sauvegardé directement)
+publish_mode: simple
+
+collections:
+
+  # ─── CONTACT & IDENTITÉ ───────────────────────────────────────────────────
+  - name: "contact"
+    label: "Contact & Identité"
+    files:
+      - name: "contact"
+        label: "Informations de contact"
+        file: "src/content/contact.json"
+        format: json
+        fields:
+          - { label: "Logo", name: logo, widget: image, hint: "Logo affiché dans la navbar, le footer et la section contact" }
+          - { label: "Nom de l'entreprise", name: companyName, widget: string }
+          - { label: "Téléphone (affiché)", name: phone, widget: string, hint: "Ex: 079 594 85 86" }
+          - { label: "Téléphone (lien href)", name: phoneHref, widget: string, hint: "Sans espaces ni tirets. Ex: 0795948586" }
+          - { label: "Email", name: email, widget: string }
+          - { label: "Adresse — ligne 1", name: addressLine1, widget: string }
+          - { label: "Adresse — ligne 2", name: addressLine2, widget: string }
+          - { label: "Accroche section contact", name: tagline, widget: text }
+          - { label: "Description footer", name: footerDescription, widget: text }
+
+  # ─── HERO / CARROUSEL ─────────────────────────────────────────────────────
+  - name: "hero"
+    label: "Hero — Carrousel"
+    files:
+      - name: "hero"
+        label: "Slides du carrousel"
+        file: "src/content/hero.json"
+        format: json
+        fields:
+          - label: "Slides"
+            name: slides
+            widget: list
+            min: 1
+            max: 6
+            fields:
+              - { label: "Image de fond", name: image, widget: image }
+              - { label: "Étiquette (tag)", name: tag, widget: string, hint: "Ex: Aménagement extérieur" }
+              - { label: "Titre principal", name: title, widget: text, hint: "Utilisez \\n pour les sauts de ligne" }
+              - { label: "Sous-titre", name: sub, widget: string }
+              - { label: "Texte du bouton CTA", name: cta, widget: string }
+              - label: "Lien du bouton CTA"
+                name: ctaHref
+                widget: select
+                options:
+                  - { label: "Section Contact", value: "#contact" }
+                  - { label: "Section Services", value: "#services" }
+                  - { label: "Section Réalisations", value: "#realisations" }
+                  - { label: "Section À propos", value: "#apropos" }
+
+  # ─── À PROPOS ─────────────────────────────────────────────────────────────
+  - name: "about"
+    label: "Section À propos"
+    files:
+      - name: "about"
+        label: "Contenu À propos"
+        file: "src/content/about.json"
+        format: json
+        fields:
+          - { label: "Photo principale", name: image, widget: image }
+          - { label: "Titre du badge (ex: Saxon, Valais)", name: badgeTitle, widget: string }
+          - { label: "Sous-titre du badge", name: badgeSubtitle, widget: string }
+          - { label: "Label de section", name: sectionLabel, widget: string, hint: "Petit texte au-dessus du titre. Ex: Qui sommes-nous" }
+          - { label: "Titre (ligne 1)", name: title, widget: string }
+          - { label: "Titre (ligne 2, grisée)", name: titleAccent, widget: string }
+          - { label: "Paragraphe principal", name: description1, widget: text }
+          - { label: "Paragraphe secondaire", name: description2, widget: text }
+          - label: "Points clés (checklist)"
+            name: points
+            widget: list
+            field: { label: "Point", name: point, widget: string }
+
+  # ─── SERVICES ─────────────────────────────────────────────────────────────
+  - name: "services"
+    label: "Services"
+    files:
+      - name: "services"
+        label: "Liste des services"
+        file: "src/content/services.json"
+        format: json
+        fields:
+          - { label: "Image du service phare (Signalétique)", name: highlightImage, widget: image }
+          - label: "Services"
+            name: services
+            widget: list
+            fields:
+              - { label: "Titre", name: title, widget: string }
+              - { label: "Description", name: desc, widget: text }
+              - label: "Icône"
+                name: icon
+                widget: select
+                options:
+                  - { label: "Marteau (Rénovation)", value: "Hammer" }
+                  - { label: "Maison (Aménagement)", value: "Home" }
+                  - { label: "Panneau (Signalétique)", value: "Signpost" }
+                  - { label: "Arbre (Espaces verts)", value: "TreePine" }
+                  - { label: "Clé (Maçonnerie)", value: "Wrench" }
+                  - { label: "Sirène (Urgence)", value: "Siren" }
+                  - { label: "Cadenas (Serrurerie)", value: "Lock" }
+                  - { label: "Immeuble (Conciergerie)", value: "Building2" }
+                  - { label: "Porte (Menuiserie)", value: "DoorOpen" }
+                  - { label: "Bouclier (Sinistres)", value: "ShieldAlert" }
+
+  # ─── STATISTIQUES ─────────────────────────────────────────────────────────
+  - name: "stats"
+    label: "Statistiques"
+    files:
+      - name: "stats"
+        label: "Barre de statistiques"
+        file: "src/content/stats.json"
+        format: json
+        fields:
+          - label: "Statistiques"
+            name: stats
+            widget: list
+            min: 4
+            max: 4
+            fields:
+              - { label: "Chiffre / Valeur", name: number, widget: string, hint: "Ex: 10+, 100%, CH" }
+              - { label: "Étiquette", name: label, widget: string }
+
+  # ─── BANNIÈRE URGENCE ─────────────────────────────────────────────────────
+  - name: "banner"
+    label: "Bannière Urgence"
+    files:
+      - name: "banner"
+        label: "Section Urgence"
+        file: "src/content/banner.json"
+        format: json
+        fields:
+          - { label: "Image de fond", name: backgroundImage, widget: image }
+          - { label: "Label de section", name: sectionLabel, widget: string }
+          - { label: "Titre ligne 1", name: title, widget: string }
+          - { label: "Titre ligne 2 (grisée)", name: titleAccent, widget: string }
+          - { label: "Titre ligne 3", name: titleSuffix, widget: string }
+          - { label: "Description", name: description, widget: text }
+          - label: "Chiffres clés"
+            name: stats
+            widget: list
+            min: 4
+            max: 4
+            fields:
+              - { label: "Valeur", name: val, widget: string }
+              - { label: "Étiquette", name: label, widget: string }
+
+  # ─── PORTFOLIO ────────────────────────────────────────────────────────────
+  - name: "portfolio"
+    label: "Portfolio"
+    files:
+      - name: "portfolio"
+        label: "Galerie photos"
+        file: "src/content/portfolio.json"
+        format: json
+        fields:
+          - label: "Travaux & Rénovation"
+            name: travaux
+            widget: list
+            fields:
+              - { label: "Photo", name: image, widget: image }
+              - { label: "Légende", name: label, widget: string }
+          - label: "Signalétique & Enseignes"
+            name: signaletique
+            widget: list
+            fields:
+              - { label: "Photo", name: image, widget: image }
+              - { label: "Légende", name: label, widget: string }

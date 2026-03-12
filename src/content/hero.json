@@ -1,0 +1,28 @@
+{
+  "slides": [
+    {
+      "image": "https://media.base44.com/images/public/user_69ad9270f13c93807a75f658/4e07e70a8_IMG_0785.jpg",
+      "tag": "Aménagement extérieur",
+      "title": "Votre partenaire de\nconfiance pour tous\nvos travaux",
+      "sub": "Construction · Rénovation · Signalétique",
+      "cta": "Demander un devis gratuit",
+      "ctaHref": "#contact"
+    },
+    {
+      "image": "https://media.base44.com/images/public/user_69ad9270f13c93807a75f658/18ca72e0f_IMG_2478.jpg",
+      "tag": "Aménagement intérieur",
+      "title": "Des finitions\npremium pour des\nespaces d'exception",
+      "sub": "Plafonds lumineux · Décoration · Design",
+      "cta": "Voir nos réalisations",
+      "ctaHref": "#realisations"
+    },
+    {
+      "image": "https://media.base44.com/images/public/user_69ad9270f13c93807a75f658/68d5cf469_IMG_6304.jpg",
+      "tag": "Menuiserie & Serrurerie",
+      "title": "Artisanat métallique\nd'excellence sur\nmesure",
+      "sub": "Escaliers · Garde-corps · Portails",
+      "cta": "Nos services",
+      "ctaHref": "#services"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "travaux": [
+    { "image": "https://media.base44.com/images/public/user_69ad9270f13c93807a75f658/4e07e70a8_IMG_0785.jpg", "label": "Terrasse en bois & acier" },
+    { "image": "https://media.base44.com/images/public/user_69ad9270f13c93807a75f658/c32bd3a01_IMG_7429.jpg", "label": "Charpente bois" },
+    { "image": "https://media.base44.com/images/public/user_69ad9270f13c93807a75f658/18ca72e0f_IMG_2478.jpg", "label": "Plafond lumineux" },
+    { "image": "https://media.base44.com/images/public/user_69ad9270f13c93807a75f658/d93ff8397_IMG_2476.jpg", "label": "Aménagement intérieur" },
+    { "image": "https://media.base44.com/images/public/user_69ad9270f13c93807a75f658/235c146a7_IMG_5524.jpg", "label": "Éclairage LED design" },
+    { "image": "https://media.base44.com/images/public/user_69ad9270f13c93807a75f658/99922d06d_IMG_2479.jpg", "label": "Menuiserie extérieure" },
+    { "image": "https://media.base44.com/images/public/user_69ad9270f13c93807a75f658/68d5cf469_IMG_6304.jpg", "label": "Escalier métallique" },
+    { "image": "https://media.base44.com/images/public/user_69ad9270f13c93807a75f658/8e0becd37_IMG_5536.jpg", "label": "Finitions intérieures" }
+  ],
+  "signaletique": [
+    { "image": "https://media.base44.com/images/public/user_69ad9270f13c93807a75f658/f24c0cd43_IMG_2476.jpg", "label": "Enseigne métallique" },
+    { "image": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&q=80", "label": "Lettrage vitrine" },
+    { "image": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&q=80", "label": "Totem signalétique" },
+    { "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80", "label": "Signalisation bâtiment" },
+    { "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=800&q=80", "label": "Enseigne lumineuse" },
+    { "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80", "label": "Habillage façade" },
+    { "image": "https://images.unsplash.com/photo-1516997121675-4c2d1684aa3e?w=800&q=80", "label": "Panneau directionnel" },
+    { "image": "https://images.unsplash.com/photo-1563906267088-b029e7101114?w=800&q=80", "label": "Signalétique événementielle" }
+  ]
+}
